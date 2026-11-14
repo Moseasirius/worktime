@@ -4,8 +4,8 @@
 
 | 子目录 | 内容 | 仓库地址 |
 |--------|------|---------|
-| `miniapp/` | 微信小程序前端（原生开发，无框架） | 本地仓库，待推送到 GitHub |
-| `server/` | Go 后端 API（gin-free 原生 net/http + MySQL） | `git@github.com:Moseasirius/hour-record-api.git` |
+| `wk-miniapp/` | 微信小程序前端（原生开发，无框架） | `git@github.com:Moseasirius/wk-miniapp.git` |
+| `wk-server/` | Go 后端 API（原生 net/http + MySQL） | `git@github.com:Moseasirius/wk-server.git` |
 
 > 本仓库只维护本 README，不包含两个子仓库的代码内容（已通过 .gitignore 排除）。
 
@@ -20,8 +20,8 @@
 
 ## 快速开始
 
-1. 后端：见 `server/README.md`（需要 MySQL + 微信 AppID/Secret）
-2. 前端：微信开发者工具导入 `miniapp/` 目录，确认 `pages/index/index.js` 里 `baseUrl` 指向后端地址
+1. 后端：见 `wk-server/README.md`（需要 MySQL + 微信 AppID/Secret）
+2. 前端：微信开发者工具导入 `wk-miniapp/` 目录，确认 `pages/index/index.js` 里 `baseUrl` 指向后端地址
 3. 部署上线：需要 HTTPS 域名（备案）+ 小程序后台配置服务器域名
 
 ## 目录约定

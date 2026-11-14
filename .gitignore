@@ -1,4 +1,4 @@
 # 子目录各自是独立仓库，不纳入本仓库
-miniapp/
-server/
+wk-miniapp/
+wk-server/
 .DS_Store
